@@ -1,0 +1,6 @@
+# Ignorar configuración sensible
+config.php
+.env
+
+# Ignorar dependencias Composer si no se quieren versionar
+/vendor/
